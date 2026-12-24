@@ -10,3 +10,4 @@ providers:
   - repository: https://github.com/akyriako/devpod-provider-opentelekomcloud
   - repository: https://github.com/stackitcloud/devpod-provider-stackit
   - repository: https://github.com/kuju63/devpod-provider-podman
+  - repository: https://github.com/kay-pcplace/devpod-provider-pcplace
